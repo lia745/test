@@ -1,0 +1,101 @@
+/* ============================================
+   Design System v2 - Color & Text Style Tokens
+   ============================================ */
+
+:root {
+  /* ---------------------------
+     Gray Scale
+     --------------------------- */
+  --gray-scale-white: #ffffff;
+  --gray-scale-gray-50: #f8f8fa;
+  --gray-scale-gray-200: #e6e9ed;
+  --gray-scale-gray-500: #9ba1aa;
+  --gray-scale-gray-600: #535968;
+  --gray-scale-gray-900: #101219;
+
+  /* ---------------------------
+     Primary Color
+     --------------------------- */
+  --primary-color-purple-50: #f4f2ff;
+  --primary-color-purple-100: #eae7fd;
+  --primary-color-purple-500: #6c2ff2;
+
+  /* ---------------------------
+     Semantic / Label
+     --------------------------- */
+  --semantic-label-strong: #000000;
+
+  /* ---------------------------
+     Dim Overlay
+     --------------------------- */
+  --dim-overlay: rgba(0, 0, 0, 0.45);
+
+  /* ---------------------------
+     Shadow
+     --------------------------- */
+  --shadow-bottom-sheet: 0px -4px 24px 0px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0px 1px 3px 0px rgba(0, 0, 0, 0.06);
+
+  /* ============================================
+     Text Styles
+     ============================================ */
+
+  /* Font Family */
+  --font-family-base: 'Noto Sans KR', sans-serif;
+
+  /* ---------------------------
+     Title / Heading
+     --------------------------- */
+  --text-title-font-size: 20px;
+  --text-title-font-weight: 700; /* Bold */
+  --text-title-line-height: 1.5;
+  --text-title-color: var(--gray-scale-gray-900);
+
+  /* ---------------------------
+     Body / Description
+     --------------------------- */
+  --text-body-font-size: 14px;
+  --text-body-font-weight: 400; /* Regular */
+  --text-body-line-height: 1.65;
+  --text-body-color: var(--gray-scale-gray-500);
+
+  /* ---------------------------
+     Caption / Small
+     --------------------------- */
+  --text-caption-font-size: 13px;
+  --text-caption-font-weight: 400; /* Regular */
+  --text-caption-line-height: 1.6;
+  --text-caption-color: var(--gray-scale-gray-600);
+
+  /* ---------------------------
+     Chip / Label
+     --------------------------- */
+  --text-chip-font-size: 13px;
+  --text-chip-font-weight: 700; /* Bold */
+  --text-chip-line-height: normal;
+  --text-chip-color: var(--primary-color-purple-500);
+
+  /* ---------------------------
+     Button CTA
+     --------------------------- */
+  --text-button-font-size: 16px;
+  --text-button-font-weight: 500; /* Medium */
+  --text-button-line-height: 1;
+  --text-button-color: var(--gray-scale-white);
+
+  /* ---------------------------
+     Button Caption (Secondary)
+     --------------------------- */
+  --text-button-caption-font-size: 16px;
+  --text-button-caption-font-weight: 500; /* Medium */
+  --text-button-caption-line-height: 1;
+  --text-button-caption-color: var(--gray-scale-gray-500);
+
+  /* ---------------------------
+     Small Label
+     --------------------------- */
+  --text-small-font-size: 11px;
+  --text-small-font-weight: 500; /* Medium */
+  --text-small-line-height: normal;
+  --text-small-color: var(--gray-scale-gray-900);
+}
